@@ -1,0 +1,14 @@
+[
+  {
+    "etiquetaEcologica": "Biodegradable",
+    "nombre": "Detergente Bio-Green",
+    "concentracion": "500ml",
+    "fechaVencimiento": "2026-01-10"
+  },
+  {
+    "tipoAdvertencia": "Inflamable",
+    "nombre": "Cera para Pisos",
+    "concentracion": "1L",
+    "fechaVencimiento": "2026-01-22"
+  }
+]

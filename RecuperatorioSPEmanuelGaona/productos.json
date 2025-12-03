@@ -1,0 +1,26 @@
+[
+  {
+    "tipoAdvertencia": "Corrosivo",
+    "nombre": "Lavandina Ayudin",
+    "concentracion": "2L",
+    "fechaVencimiento": "2026-08-15"
+  },
+  {
+    "etiquetaEcologica": "Biodegradable",
+    "nombre": "Detergente Bio-Green",
+    "concentracion": "500ml",
+    "fechaVencimiento": "2026-01-10"
+  },
+  {
+    "tipoAdvertencia": "Inflamable",
+    "nombre": "Cera para Pisos",
+    "concentracion": "1L",
+    "fechaVencimiento": "2026-01-22"
+  },
+  {
+    "tipoAdvertencia": "Irritante",
+    "nombre": "Lavandina Ayudin",
+    "concentracion": "1.5L",
+    "fechaVencimiento": "2026-08-15"
+  }
+]
